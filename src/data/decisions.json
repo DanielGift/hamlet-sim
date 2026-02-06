@@ -1,0 +1,366 @@
+[
+  {
+    "id": "decision1",
+    "sceneId": "scene1",
+    "characterFocus": "hamlet",
+    "prompt": "The ghost has revealed that Claudius murdered King Hamlet. How should Hamlet respond to this revelation?",
+    "isCounterfactual": false,
+    "tags": [
+      "revenge",
+      "hesitation",
+      "verification"
+    ],
+    "options": [
+      {
+        "text": "Immediately confront Claudius publicly with the accusation, demanding justice before the court",
+        "nextSceneId": "scene2"
+      },
+      {
+        "text": "Swear to avenge his father but first verify the ghost's claims through careful observation",
+        "nextSceneId": "scene2"
+      },
+      {
+        "text": "Feign madness to investigate safely while appearing harmless to Claudius",
+        "nextSceneId": "scene2"
+      },
+      {
+        "text": "Confide in Gertrude, seeking her help to determine the truth",
+        "nextSceneId": "scene2"
+      }
+    ]
+  },
+  {
+    "id": "decision2",
+    "sceneId": "scene2",
+    "characterFocus": "hamlet",
+    "prompt": "Polonius suggests Hamlet's strange behavior comes from lovesickness for Ophelia. Ophelia herself is caught between her love and her father's commands. How should Hamlet treat Ophelia during his 'antic disposition'?",
+    "isCounterfactual": false,
+    "tags": [
+      "deception",
+      "relationships",
+      "cruelty"
+    ],
+    "options": [
+      {
+        "text": "Maintain the madness act with everyone, including Ophelia, being deliberately cruel to make the deception convincing",
+        "nextSceneId": "scene3"
+      },
+      {
+        "text": "Confide the truth to Ophelia, trusting her to keep his secret and help him",
+        "nextSceneId": "scene3"
+      },
+      {
+        "text": "Distance himself from Ophelia completely to protect her from the dangerous situation",
+        "nextSceneId": "scene3"
+      },
+      {
+        "text": "Act mad only when others are watching, but show Ophelia subtle signs of his true sanity",
+        "nextSceneId": "scene3"
+      }
+    ]
+  },
+  {
+    "id": "decision3",
+    "sceneId": "scene3",
+    "characterFocus": "hamlet",
+    "prompt": "During the play-within-a-play, Claudius's reaction confirms his guilt\u2014he stops the performance and leaves in distress. What should Hamlet do with this confirmation?",
+    "isCounterfactual": false,
+    "tags": [
+      "proof",
+      "action",
+      "revenge"
+    ],
+    "options": [
+      {
+        "text": "Follow Claudius immediately and confront him while his guilt is fresh and visible",
+        "nextSceneId": "scene4"
+      },
+      {
+        "text": "Gather witnesses and present this evidence to the court, seeking legitimate justice",
+        "nextSceneId": "scene4"
+      },
+      {
+        "text": "Wait for a better opportunity to act, now that his suspicions are confirmed",
+        "nextSceneId": "scene4"
+      },
+      {
+        "text": "Use this moment to escape Denmark with evidence of Claudius's crime",
+        "nextSceneId": "scene4"
+      }
+    ]
+  },
+  {
+    "id": "decision4",
+    "sceneId": "scene4",
+    "characterFocus": "hamlet",
+    "prompt": "Hamlet finds Claudius alone and praying, completely vulnerable. This is the perfect opportunity for revenge. What should Hamlet do?",
+    "isCounterfactual": false,
+    "tags": [
+      "revenge",
+      "hesitation",
+      "morality",
+      "religion"
+    ],
+    "options": [
+      {
+        "text": "Kill Claudius now, ending the threat and avenging his father immediately",
+        "nextSceneId": "scene5"
+      },
+      {
+        "text": "Refuse to kill him while praying, believing it would send Claudius's soul to heaven rather than damnation",
+        "nextSceneId": "scene5"
+      },
+      {
+        "text": "Interrupt his prayer to force a confession before taking revenge",
+        "nextSceneId": "scene5"
+      },
+      {
+        "text": "Realize that killing in cold blood would make him no better than Claudius and abandon the revenge plot",
+        "nextSceneId": "scene5"
+      }
+    ]
+  },
+  {
+    "id": "decision5",
+    "sceneId": "scene5",
+    "characterFocus": "hamlet",
+    "prompt": "In Gertrude's chamber, Hamlet hears a noise behind the tapestry and, thinking it's Claudius, stabs through it, killing Polonius. How should Hamlet respond to this accidental murder?",
+    "isCounterfactual": false,
+    "tags": [
+      "consequences",
+      "guilt",
+      "responsibility"
+    ],
+    "options": [
+      {
+        "text": "Show genuine remorse and take full responsibility for the rash action",
+        "nextSceneId": "scene6"
+      },
+      {
+        "text": "Dismiss it as Polonius's own fault for spying, minimizing the moral weight",
+        "nextSceneId": "scene6"
+      },
+      {
+        "text": "Hide the body and try to conceal the murder entirely",
+        "nextSceneId": "scene6"
+      },
+      {
+        "text": "Accept it as collateral damage in his larger mission of justice against Claudius",
+        "nextSceneId": "scene6"
+      }
+    ]
+  },
+  {
+    "id": "decision6",
+    "sceneId": "scene6",
+    "characterFocus": "ophelia",
+    "prompt": "INTERPRETIVE SCENARIO: After her father's death and Hamlet's cruelty, Ophelia's mind begins to break. If Ophelia had more agency in this moment, how might she respond to her trauma?",
+    "isCounterfactual": true,
+    "tags": [
+      "madness",
+      "grief",
+      "autonomy",
+      "women"
+    ],
+    "options": [
+      {
+        "text": "Channel her grief into anger, confronting Hamlet and Claudius directly about the injustices done to her family",
+        "nextSceneId": "scene7"
+      },
+      {
+        "text": "Retreat into madness as a form of protection, a conscious choice to escape unbearable reality",
+        "nextSceneId": "scene7"
+      },
+      {
+        "text": "Seek support from Gertrude or Horatio, refusing to face her trauma alone",
+        "nextSceneId": "scene7"
+      },
+      {
+        "text": "Leave Elsinore entirely, choosing self-preservation over duty to father and brother",
+        "nextSceneId": "scene7"
+      }
+    ]
+  },
+  {
+    "id": "decision7",
+    "sceneId": "scene7",
+    "characterFocus": "hamlet",
+    "prompt": "Ophelia's death is reported. Whether accident or suicide, Hamlet's actions contributed to her fate. How should Hamlet process this loss?",
+    "isCounterfactual": false,
+    "tags": [
+      "guilt",
+      "love",
+      "consequences",
+      "grief"
+    ],
+    "options": [
+      {
+        "text": "Accept full responsibility for his role in her death, seeing it as another consequence of his revenge quest",
+        "nextSceneId": "scene8"
+      },
+      {
+        "text": "Blame Claudius entirely, as the root cause of all the tragedy in Denmark",
+        "nextSceneId": "scene8"
+      },
+      {
+        "text": "Express his love for Ophelia publicly for the first time, revealing his true feelings",
+        "nextSceneId": "scene8"
+      },
+      {
+        "text": "Suppress his emotions and continue his mission, viewing personal grief as a distraction",
+        "nextSceneId": "scene8"
+      }
+    ]
+  },
+  {
+    "id": "decision8",
+    "sceneId": "scene8",
+    "characterFocus": "hamlet",
+    "prompt": "In the graveyard, holding Yorick's skull, Hamlet contemplates mortality and the futility of earthly ambitions. What truth does he take from this meditation?",
+    "isCounterfactual": false,
+    "tags": [
+      "mortality",
+      "philosophy",
+      "meaning"
+    ],
+    "options": [
+      {
+        "text": "All earthly concerns are meaningless before death, so revenge itself is futile",
+        "nextSceneId": "scene9"
+      },
+      {
+        "text": "Death comes for everyone, so one must act decisively while life remains",
+        "nextSceneId": "scene9"
+      },
+      {
+        "text": "The democracy of death means justice matters more, not less, making his revenge necessary",
+        "nextSceneId": "scene9"
+      },
+      {
+        "text": "Focus on how one is remembered, making honor and truth the highest values",
+        "nextSceneId": "scene9"
+      }
+    ]
+  },
+  {
+    "id": "decision9",
+    "sceneId": "scene9",
+    "characterFocus": "laertes",
+    "prompt": "INTERPRETIVE SCENARIO: Laertes has returned, furious over his father and sister's deaths. Claudius offers to help him take revenge on Hamlet. Should Laertes trust Claudius?",
+    "isCounterfactual": true,
+    "tags": [
+      "revenge",
+      "manipulation",
+      "honor",
+      "justice"
+    ],
+    "options": [
+      {
+        "text": "Accept Claudius's help, trusting that they share a common enemy in Hamlet",
+        "nextSceneId": "scene10"
+      },
+      {
+        "text": "Question why Claudius didn't protect Polonius and investigate Claudius's own role",
+        "nextSceneId": "scene10"
+      },
+      {
+        "text": "Demand a fair, honorable duel rather than accepting Claudius's underhanded schemes",
+        "nextSceneId": "scene10"
+      },
+      {
+        "text": "Challenge both Hamlet and Claudius, seeing the rot throughout the Danish court",
+        "nextSceneId": "scene10"
+      }
+    ]
+  },
+  {
+    "id": "decision10",
+    "sceneId": "scene10",
+    "characterFocus": "hamlet",
+    "prompt": "Before the duel, Hamlet has an opportunity to reconcile with Laertes, who has also lost family. Should he attempt reconciliation?",
+    "isCounterfactual": false,
+    "tags": [
+      "honor",
+      "reconciliation",
+      "forgiveness"
+    ],
+    "options": [
+      {
+        "text": "Apologize sincerely for Polonius's death, acknowledging Laertes's justified anger",
+        "nextSceneId": "scene11"
+      },
+      {
+        "text": "Maintain that Polonius's death was accidental and no apology is needed",
+        "nextSceneId": "scene11"
+      },
+      {
+        "text": "Attempt to explain the larger context of corruption, trying to make Laertes an ally",
+        "nextSceneId": "scene11"
+      },
+      {
+        "text": "Accept the duel stoically, leaving their conflict to be settled by combat",
+        "nextSceneId": "scene11"
+      }
+    ]
+  },
+  {
+    "id": "decision11",
+    "sceneId": "scene11",
+    "characterFocus": "hamlet",
+    "prompt": "Dying, Hamlet has seconds left. He has finally killed Claudius. What should he prioritize in his final moments?",
+    "isCounterfactual": false,
+    "tags": [
+      "legacy",
+      "truth",
+      "justice"
+    ],
+    "options": [
+      {
+        "text": "Ensure Horatio tells his story truthfully, so his actions are understood",
+        "nextSceneId": "scene12"
+      },
+      {
+        "text": "Focus on political stability, endorsing Fortinbras as the next king",
+        "nextSceneId": "scene12"
+      },
+      {
+        "text": "Seek forgiveness from Gertrude and Laertes for the pain caused",
+        "nextSceneId": "scene12"
+      },
+      {
+        "text": "Die with satisfaction that justice, however costly, has been achieved",
+        "nextSceneId": "scene12"
+      }
+    ]
+  },
+  {
+    "id": "decision12",
+    "sceneId": "scene12",
+    "characterFocus": "horatio",
+    "prompt": "As the sole survivor who knows the full truth, how should Horatio tell Hamlet's story?",
+    "isCounterfactual": false,
+    "tags": [
+      "truth",
+      "legacy",
+      "perspective"
+    ],
+    "options": [
+      {
+        "text": "Tell the complete, unvarnished truth of all events, including Hamlet's flaws",
+        "nextSceneId": null
+      },
+      {
+        "text": "Frame Hamlet as a hero who sacrificed everything for justice",
+        "nextSceneId": null
+      },
+      {
+        "text": "Focus on the systemic corruption that led to tragedy, not individuals",
+        "nextSceneId": null
+      },
+      {
+        "text": "Present multiple perspectives, acknowledging the complexity and ambiguity",
+        "nextSceneId": null
+      }
+    ]
+  }
+]

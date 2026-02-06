@@ -1,0 +1,122 @@
+[
+  {
+    "id": "scene1",
+    "act": "Act I",
+    "title": "The Ghost's Revelation",
+    "description": "On the battlements of Elsinore, Hamlet encounters his father's ghost, who reveals he was murdered by Claudius. The ghost demands vengeance.",
+    "context": "Following King Hamlet's sudden death, Claudius has married Gertrude and taken the throne. Young Hamlet is disturbed by the hasty marriage and his mother's seeming betrayal.",
+    "visual": "ghost",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene2",
+    "act": "Act II",
+    "title": "The Antic Disposition",
+    "description": "Hamlet has decided to feign madness to investigate his father's murder. Polonius believes Hamlet's madness stems from rejected love for Ophelia.",
+    "context": "Hamlet has been acting strangely, and the court is concerned. He has begun to alienate those around him, including Ophelia.",
+    "visual": "contemplation",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene3",
+    "act": "Act II",
+    "title": "The Mousetrap",
+    "description": "Hamlet arranges a play that mirrors his father's murder to observe Claudius's reaction and confirm his guilt.",
+    "context": "A troupe of actors has arrived at Elsinore. Hamlet sees an opportunity to 'catch the conscience of the king.'",
+    "visual": "play",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene4",
+    "act": "Act III",
+    "title": "The Prayer Scene",
+    "description": "Hamlet finds Claudius alone, praying and vulnerable. This is his clearest opportunity for revenge.",
+    "context": "The play has confirmed Claudius's guilt. Claudius is now attempting to pray for forgiveness for his sins.",
+    "visual": "contemplation",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene5",
+    "act": "Act III",
+    "title": "Confrontation with Gertrude",
+    "description": "In Gertrude's chamber, Hamlet confronts his mother about her marriage to Claudius. Polonius, hiding behind a tapestry, is killed by Hamlet.",
+    "context": "Hamlet has been summoned to his mother's chambers. He is determined to make her see the wrongness of her marriage to Claudius.",
+    "visual": "confrontation",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene6",
+    "act": "Act III",
+    "title": "Ophelia's Condition",
+    "description": "After her father's death and Hamlet's rejection, Ophelia's mental state deteriorates. She distributes flowers and speaks in riddles.",
+    "context": "Ophelia has been profoundly affected by Polonius's death and Hamlet's cruel treatment of her.",
+    "visual": "contemplation",
+    "isCounterfactual": true,
+    "isFinal": false
+  },
+  {
+    "id": "scene7",
+    "act": "Act IV",
+    "title": "Ophelia's Fate",
+    "description": "News arrives of Ophelia's death by drowning. The circumstances are unclear\u2014accident or suicide.",
+    "context": "Laertes has returned from France, enraged by his father's death. Now he must face the loss of his sister as well.",
+    "visual": "contemplation",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene8",
+    "act": "Act IV",
+    "title": "The Graveyard",
+    "description": "Hamlet encounters gravediggers preparing Ophelia's grave. He meditates on death and mortality, holding Yorick's skull.",
+    "context": "Hamlet has returned from England, where Claudius had sent him to be killed. He has escaped the plot.",
+    "visual": "contemplation",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene9",
+    "act": "Act V",
+    "title": "Laertes's Revenge",
+    "description": "Laertes, manipulated by Claudius, challenges Hamlet to a duel. Claudius has poisoned Laertes's sword as insurance.",
+    "context": "Laertes wants revenge for both his father and sister. Claudius has convinced him that Hamlet is wholly to blame.",
+    "visual": "confrontation",
+    "isCounterfactual": true,
+    "isFinal": false
+  },
+  {
+    "id": "scene10",
+    "act": "Act V",
+    "title": "The Final Duel",
+    "description": "The duel begins. Both combatants are wounded by the poisoned sword. Gertrude drinks the poisoned wine meant for Hamlet.",
+    "context": "The stage is set for a 'friendly' duel, but Claudius has arranged multiple backup plans to ensure Hamlet's death.",
+    "visual": "duel",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene11",
+    "act": "Act V",
+    "title": "The Dying Moments",
+    "description": "As Hamlet lies dying, he must decide how to use his final moments and what legacy to leave.",
+    "context": "Gertrude is dead. Laertes has revealed Claudius's treachery. Hamlet has finally killed Claudius. Now Hamlet himself is dying from the poisoned sword.",
+    "visual": "contemplation",
+    "isCounterfactual": false,
+    "isFinal": false
+  },
+  {
+    "id": "scene12",
+    "act": "Act V",
+    "title": "Conclusion",
+    "description": "The tragedy concludes. Fortinbras arrives to claim Denmark. Horatio lives to tell Hamlet's story.",
+    "context": "The stage is littered with bodies. The royal family of Denmark has been destroyed by revenge and ambition.",
+    "visual": "contemplation",
+    "isCounterfactual": false,
+    "isFinal": true
+  }
+]

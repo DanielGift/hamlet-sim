@@ -1,0 +1,50 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check if user is a teacher
+    function isTeacher() {
+      return request.auth != null && 
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'teacher';
+    }
+    
+    // Users collection
+    match /users/{userId} {
+      // Users can read and update their own profile
+      allow read, update: if request.auth != null && request.auth.uid == userId;
+      
+      // Teachers can read all user profiles
+      allow read: if isTeacher();
+      
+      // New users can create their profile on first login
+      allow create: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Progress collection
+    match /progress/{userId} {
+      // Users can read and write their own progress
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+      
+      // Teachers can read all progress
+      allow read: if isTeacher();
+    }
+    
+    // Submissions collection
+    match /submissions/{submissionId} {
+      // Users can read their own submission
+      allow read: if request.auth != null && request.auth.uid == submissionId;
+      
+      // Users can create their own submission
+      allow create: if request.auth != null && request.auth.uid == submissionId;
+      
+      // Teachers can read all submissions
+      allow read: if isTeacher();
+    }
+    
+    // Sections collection (optional)
+    match /sections/{sectionId} {
+      allow read: if request.auth != null;
+      allow write: if isTeacher();
+    }
+  }
+}

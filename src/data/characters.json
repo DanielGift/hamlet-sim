@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hamlet",
+    "name": "Hamlet",
+    "traits": ["Melancholic", "Philosophical", "Indecisive", "Contemplative", "Vengeful"],
+    "keyQuote": "To be, or not to be, that is the question"
+  },
+  {
+    "id": "claudius",
+    "name": "Claudius",
+    "traits": ["Ambitious", "Manipulative", "Guilty", "Calculating"],
+    "keyQuote": "My words fly up, my thoughts remain below"
+  },
+  {
+    "id": "gertrude",
+    "name": "Gertrude",
+    "traits": ["Conflicted", "Naive", "Loving", "Dependent"],
+    "keyQuote": "The lady protests too much, methinks"
+  },
+  {
+    "id": "ophelia",
+    "name": "Ophelia",
+    "traits": ["Innocent", "Obedient", "Fragile", "Dutiful"],
+    "keyQuote": "We know what we are, but know not what we may be"
+  },
+  {
+    "id": "polonius",
+    "name": "Polonius",
+    "traits": ["Meddlesome", "Verbose", "Loyal", "Foolish"],
+    "keyQuote": "To thine own self be true"
+  },
+  {
+    "id": "laertes",
+    "name": "Laertes",
+    "traits": ["Impulsive", "Passionate", "Protective", "Honorable"],
+    "keyQuote": "I dare damnation"
+  },
+  {
+    "id": "horatio",
+    "name": "Horatio",
+    "traits": ["Loyal", "Rational", "Steadfast", "Trustworthy"],
+    "keyQuote": "There are more things in heaven and earth"
+  }
+]

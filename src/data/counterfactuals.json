@@ -1,0 +1,14 @@
+[
+  {
+    "id": "cf1",
+    "title": "Ophelia's Agency",
+    "description": "Exploring what Ophelia might do if given more autonomy and voice in the play",
+    "linkedDecisionId": "decision6"
+  },
+  {
+    "id": "cf2",
+    "title": "Laertes's Choice",
+    "description": "Examining whether Laertes would accept or question Claudius's offer of alliance",
+    "linkedDecisionId": "decision9"
+  }
+]
